@@ -1,0 +1,524 @@
+* {
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            background-color: black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px;
+
+        }
+
+        #logo {
+            height: 80px;
+            width: 80px;
+            background-size: cover;
+            background-position: center;
+            background-image: url(weblogo.jpeg);
+            border-radius: 40px;
+            border: rgb(93, 0, 252) solid;
+        }
+
+        #navopt {
+            color: white;
+            list-style: none;
+            display: flex;
+            flex-direction: row;
+            font-size: 20px;
+            padding: 5px;
+
+        }
+
+        .nv {
+            padding: 7px;
+            color: white;
+            text-decoration: none;
+            transition-duration: 0.2s;
+        }
+
+        .nv:hover {
+            transform: scale(1.05);
+        }
+
+        #frbg {
+            background-image: url(headbg.jpg);
+            background-size: cover;
+            height: 400px;
+            background-position: center;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+            background-attachment: fixed;
+            background-color: rgba(0, 0, 0, 0.011);
+
+        }
+
+        #slogan {
+            color: aliceblue;
+            font-size: 30px;
+            font-family: "Playfair Display", serif;
+            font-optical-sizing: auto;
+            font-weight: 800;
+            font-style: normal;
+            font-style: italic;
+            line-height: 2;
+            word-spacing: 5px;
+            text-shadow: 2px 2px 2px rgb(0, 0, 0);
+            /* text shadow me 3 coordinate hote h or ek color */
+        }
+
+        #food {
+    margin-left: 10px;
+    width: 300px;
+    padding: 15px;
+    font-size: 20px;
+    border: 2px solid orange;
+    border-radius: 45px;
+}
+
+        #foood {
+    color: aliceblue;
+    font-weight: 800;
+    text-shadow: 1px 1px 10px black;
+}
+
+        #cardpart {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+        .card {
+    width: 200px;
+    height: 250px;
+    margin: 20px;
+    margin-top: 50px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+        #c6 section {
+            background-image: url(https://www.eg2i.com/uploads/product_image/product_795_1.jpg);
+
+            height: 160px;
+            width: 160px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 80px;
+        }
+
+        #c5 section {
+            background-image: url(https://img.freepik.com/free-photo/pizza-pizza-filled-with-tomatoes-salami-olives_140725-1200.jpg?semt=ais_hybrid&w=740&q=80);
+
+            height: 160px;
+            width: 160px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 80px;
+        }
+
+        #c4 section {
+            background-image: url(https://restaurantindia.s3.ap-south-1.amazonaws.com/s3fs-public/2020-02/Chilli-Garlic-Noodles-Veg.jpg);
+
+            height: 160px;
+            width: 160px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 80px;
+        }
+
+        #c3 section {
+            background-image: url(https://fullofplants.com/wp-content/uploads/2022/05/vegan-kimchi-noodles-korean-inspired-bibim-guksu-thumb.jpg);
+
+            height: 160px;
+            width: 160px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 80px;
+        }
+
+
+        #c2 section {
+            background-image: url(chole.jpg);
+
+            height: 160px;
+            width: 160px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 80px;
+        }
+
+        #c1 section {
+            background-image: url(https://sukhis.com/app/uploads/2022/04/image1-6-1024x684.jpg);
+            display: flex;
+            height: 160px;
+            width: 160px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 80px;
+            color: aliceblue;
+
+        }
+
+        .C11 {
+    text-align: center;
+    color: rgb(7, 8, 8);
+    padding-top: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Playfair Display", serif;
+}
+
+.dull {
+            transition-duration: 0.3s;
+        }
+
+        .dull:hover {
+    filter: brightness(90%);
+    transform: scale(1.05);
+}
+
+        
+
+        #trend {
+            height: 400px;
+            width: 100%;
+            background-color: #ffffff;
+        }
+
+        .trendbox {
+            background-color: #ffffff;
+            height: 300px;
+            width: 22%;
+            margin: 10px;
+            border-radius: 15px;
+            transition-duration: 0.4s;
+        }
+
+        .trendbox:hover {
+            box-shadow: 0px 5px 0px 0px #a8a1a1;
+            filter: brightness(99%);
+        }
+
+        #trebb {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #boxback {
+            background-image: url(rice.avif);
+
+            border-radius: 10px 10px 0px 0px;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+
+        }
+
+        #boxback2 {
+            background-image: url(https://b.zmtcdn.com/data/pictures/3/20032723/c44457c925c60999e744c318e594f96c_o2_featured_v2.jpg?output-format=webp);
+
+            border-radius: 10px 10px 0px 0px;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+
+        }
+
+        #boxback3 {
+            background-image: url(https://vismaifood.com/storage/app/uploads/public/8b4/19e/427/thumb__1200_0_0_0_auto.jpg);
+
+            border-radius: 10px 10px 0px 0px;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+
+        }
+
+        #boxback4 {
+            background-image: url(https://b.zmtcdn.com/data/dish_photos/8f1/02a267365a79ed704c35b48c5be4f8f1.jpeg);
+
+            border-radius: 10px 10px 0px 0px;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+
+        }
+
+        .name {
+            margin-top: 10px;
+            color: #353232;
+            font-size: 20px;
+            font-weight: 600;
+            display: inline-block;
+            margin-left: 5px;
+        }
+
+        .distance {
+    float: right;
+    height: 20px;
+    width: 50px;
+    margin-top: 10px;
+    display: inline-block;
+    font-size: 20px;
+    color: #a9afb0;
+}
+
+        #brand_container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            padding-top: 25px;
+
+
+            display: flex;
+            background-color: rgb(240, 240, 240);
+
+        }
+
+        .br_dp_box {
+            height: 230px;
+            width: 200px;
+            background-color: rgb(240, 240, 240);
+            margin: 15px;
+        }
+
+        .dp {
+            background-image: url(https://images.seeklogo.com/logo-png/25/1/dominos-pizza-logo-png_seeklogo-255785.png);
+
+            height: 140px;
+            width: 140px;
+            border-radius: 70px;
+
+            background-position: center;
+            background-size: cover;
+            border: 2px solid rgb(255, 255, 255);
+
+            margin: 10px;
+            margin-left: 20px;
+
+            transition-duration: 0.5s;
+
+        }
+
+        .image {
+            transition-duration: 0.2s;
+        }
+
+        .image:hover {
+            filter: brightness(90%);
+        }
+
+        .dp:hover {
+            filter: brightness(90%);
+            transform: scale(1.04);
+        }
+
+        .brand_name {
+            font-size: 25px;
+            text-align: center;
+        }
+
+        .brand_name a {
+            color: #010101;
+            text-decoration: none;
+        }
+
+        #dp2 {
+            background-image: url(https://i.ytimg.com/vi/AAABX7DP6vk/maxresdefault.jpg);
+        }
+
+        #dp3 {
+            background-image: url(https://www.designyourway.net/blog/wp-content/uploads/2019/10/s1-3-7.jpg);
+        }
+
+        /* #dp5{ background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJjLqr00iy6UHFOZZXSoW3pMDHajR_Uv-Ypg&s);} */
+
+        #dp6 {
+            background-image: url(https://cdn.mos.cms.futurecdn.net/AxH8zPoAMccDHmsebjjgvP.jpg);
+        }
+
+        #dp7 {
+            background-image: url(https://media.licdn.com/dms/image/v2/C560BAQED1lNwI10RBQ/company-logo_200_200/company-logo_200_200/0/1645773629680/mithaas_logo?e=2147483647&v=beta&t=S1CL906hiadfUzBAc73m5SbAceennwVAZ3XAxQRyGAg);
+        }
+
+        #dp8 {
+            background-image: url(https://i.pinimg.com/736x/4b/eb/2a/4beb2a37a5810f9eacc37e3c6234889c.jpg);
+        }
+
+        .location {
+            padding-top: 15px;
+            color: #ea7c64;
+            font-size: 20px;
+            font-weight: 600;
+            margin-left: 5px;
+        }
+
+        .address {
+            color: #f17155ee;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin-top: 3px;
+            margin-left: 5px;
+
+        }
+
+        #offer {
+            height: 350px;
+            width: 100%;
+            background-color: rgb(255, 255, 255);
+            margin-bottom: 40px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .offer_card {
+            height: 350px;
+            width: 1000px;
+
+            background-image: url(offer.png);
+
+            background-position: center;
+            background-size: cover;
+
+            border-radius: 20px;
+
+            transition-duration: 0.2s;
+
+        }
+
+        .offer_card:hover {
+            filter: brightness(90%);
+            transform: scale(1.1)
+        }
+
+        #infopage {
+            /* height: 400px; */
+            width: 100%;
+            background-color: rgb(255, 255, 255);
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+
+        }
+
+        #LOWHEADING {
+            padding-left: 60px;
+            color: rgb(94, 96, 97);
+            background-color: rgb(255, 255, 255);
+        }
+
+        .infocontain {
+            background-color: #ffffff;
+            height: 300px;
+            width: 200px;
+            margin-left: 10px;
+        }
+
+        .infohead {
+            color: #797676;
+            font-size: 20px;
+            padding: 20px 0px 15px 0px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .infotext {
+            color: #a9a4a4;
+            padding-bottom: 5px;
+            font-family: "Cause", cursive;
+            font-optical-sizing: auto;
+            font-weight: 600;
+            font-style: normal;
+        }
+
+        #imglink
+        {
+            display: flex;
+        }
+
+        .lklogo
+        {
+            height: 40px;
+            width: 40px;
+            margin: 5px;;
+
+            background-color: #1f1717;
+        }
+
+
+        #ig
+        {
+            background-image: url(https://icones.pro/wp-content/uploads/2021/02/instagram-logo-icone4.png);
+
+            background-position: center;
+            background-size: cover;
+
+            border-radius: 20px;
+        }
+
+        #fb
+        {
+            background-image: url(https://img.freepik.com/premium-vector/facebook-logo-vector-facebook-official-logo-vector-facebook-logo-illustrator_1002350-1803.jpg?semt=ais_hybrid&w=740&q=80);
+        
+            background-position: center;
+            background-size: cover;
+
+            border-radius: 20px;
+        }
+
+        #lnk
+        {
+            background-image: url(https://images.icon-icons.com/2429/PNG/512/linkedin_logo_icon_147268.png);
+        
+            background-position: center;
+            background-size: cover;
+
+            border-radius: 20px;
+        }
+
+        #x
+        {
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4d6wyiCpO9m-kdAnWIgeJTPFxsxZZf0GauQ&s);
+        
+            background-position: center;
+            background-size: cover;
+
+            border-radius: 20px;
+
+        }
+
+        #playstore
+        {
+            background-image: url(https://www.graphicaudio.net/pub/media/wysiwyg/App_Android1.jpg);
+
+            height: 50px;
+            width: 150px;
+
+            background-size: cover;
+            background-position: center;
+
+        }
+
+        #apple
+        {
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzRNHdGo9kEMQfYp97VJI-cGl0FOb6NiCY3w&s);
+
+            height: 50px;
+            width: 130px;
+
+            background-size: cover;
+            background-position: center;
+            border-radius: 8px;
+
+        }
